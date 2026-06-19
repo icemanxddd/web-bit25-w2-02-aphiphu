@@ -30,8 +30,10 @@
      <div class="card-body">
      <form action="result2.php" method="post">
           <label for="">กรอกรัศมีวงกลม</label> <br>
+          <div class="btn">
           <input type="number" name="radius" class="btn"> <br>
-          <button style="width: 55%; background-color: black; color: white; border-radius: 5px; height: 50px; margin-top: 20px;">คำนวณ</button>
+          </div>
+          <button style="width: 100%; background-color: black; color: white; border-radius: 5px; height: 40px; margin-top: 20px;">คำนวณ</button>
      </form>
      </div>
      </div>
